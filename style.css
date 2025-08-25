@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #2BC994, #7993E7);
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+h1 {
+    font: size 3rem;
+    color: red;
+    margin-bottom: 10px;
+    animation: bounce 1s infinite alternate;
+
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+.balloon {
+    position: absolute;
+    bottom: -100px;
+    animation: floatUp 10s linear infinite
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
+.confetti{
+    position:absolute;
+width:8px;
+height:8px;
+background-color:rgb(231, 63, 91);
+animation:fall 3s linear infinite;
+}
+@keyframes fall{
+    0%{transform:translateY(0) rotate(0deg); opacity:1;}
+    100%{transform:translateY(100vh) rotate(720deg); opacity:0;}
+
+}
+.gallery{
+   display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:30px;
+
+}
+.gallery img{
+    width:250px;
+border-radius: 10px;
+height:auto;
+box-shadow:0 4px 8px rgba(0,0,0,0.2);
+opacity:0;
+animation:fadeIn 1s ease forwards;
+}
+@keyframes fadeIn{
+    to{opacity:1;transform:scale(1.05);}
+}
+.gallery img:nth-child(1){
+    animation-delay:0.2s;
+}
+
+.gallery img:nth-child(2){
+   animation-delay:0.4s;
+}
+.gallery img:nth-child(3){
+    animation-delay:0.6s;
+}
